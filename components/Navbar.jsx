@@ -157,7 +157,7 @@ const Navbar = memo(({ setSelectedProject }) => {
         aria-label="Main navigation"
       >
         <ul
-          className={`flex items-center ${
+          className={`flex justify-end items-center ${
             isHomePage
               ? "uppercase font-omiofont3 lg:text-[12px] md:text-[12px] sm:text-[12px] text-[12px] lg:tracking-[0.5em] md:tracking-[0.4em] sm:tracking-[0.3em] tracking-wide justify-center flex-wrap lg:gap-36 md:gap-24 sm:gap-12 gap-8"
               : "space-x-6 md:space-x-8 font-omiofont3 text-[12px] uppercase tracking-[0.5em] h-[72px]"
