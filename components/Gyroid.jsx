@@ -216,7 +216,7 @@ const ShaderScene = memo(
     const uniforms = useMemo(() => {
       const h = PAGE_PRESETS.home;
       return {
-        iTime:        { value: 0 },
+        iTime:        { value: 100 },
         iResolution:  { value: new THREE.Vector2(size.width * dpr, size.height * dpr) },
         iMouse:       { value: new THREE.Vector2(0, 0) },
         orbOpacity:   { value: h.orbOpacity },
@@ -413,8 +413,8 @@ const Stars = memo(({
     groupRef.current.children.forEach((s, i) => {
       s.rotation.z = -0.03 * t * (i < 4 ? i + 1 : -(i + 1));
     });
-    camera.position.x += (-mouseCurrent.current.x - camera.position.x) * 0.05;
-    camera.position.y += ( mouseCurrent.current.y - camera.position.y) * 0.05;
+ camera.position.x += (-mouseCurrent.current.x * 0.01 - camera.position.x) * 0.05;
+camera.position.y += ( mouseCurrent.current.y * 0.01 - camera.position.y) * 0.05;
   });
 
   return null;
